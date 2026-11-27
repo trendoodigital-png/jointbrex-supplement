@@ -1,0 +1,30 @@
+# JointBrex Product Guide
+
+> Independent, affiliate-funded information page about JointBrex, a capsule dietary supplement marketed for joint wellness and mobility. Not the manufacturer or seller. Facts checked 28 November 2026.
+
+## Key facts
+- Form: capsules; 2 capsules daily, preferably before a meal with a full glass of water, per the official website.
+- Supply: 60 capsules per bottle, about 30 days.
+- Allergen: contains ingredients derived from crustacean shellfish, per the seller.
+- No clinical trial of the finished product was found; the scientific references on the sales page cover ingredients that are not in the listed formula.
+- The official website does not publish a Supplement Facts panel or ingredient amounts; the bottle front carries the phrase "For Pain Relief From Muscle & Joint Injuries."
+- Listed ingredients: Glucosamine Sulfate; Chondroitin Sulfate; Boswellia Extract; Turmeric (Curcumin); MSM (Methylsulfonylmethane); Bromelain
+- Package prices shown: 2 Bottle $79/bottle (Shipping (shown at checkout)), 3 Bottles $69/bottle (FREE US Shipping), 6 Bottles $49/bottle (FREE US Shipping)
+- Seller guarantee: 60 days (seller terms apply)
+- Retailer: BuyGoods
+
+## Main pages
+- [Home](https://jointbrex-supplement.vercel.app/): overview and product information
+- [Ingredients](https://jointbrex-supplement.vercel.app/#ingredients): published ingredients and amounts
+- [Comparison](https://jointbrex-supplement.vercel.app/#comparison): how to compare it with other supplements
+- [Pricing](https://jointbrex-supplement.vercel.app/#pricing): package options
+- [FAQ](https://jointbrex-supplement.vercel.app/#faq): 10 questions
+- [Sources](https://jointbrex-supplement.vercel.app/#sources): educational resources
+
+## Legal
+- [Privacy Policy](https://jointbrex-supplement.vercel.app/privacy-policy/)
+- [Terms of Use](https://jointbrex-supplement.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://jointbrex-supplement.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://jointbrex-supplement.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://jointbrex-supplement.vercel.app/shipping-policy/)
+- [Refund Policy](https://jointbrex-supplement.vercel.app/refund-policy/)
